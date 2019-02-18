@@ -5,6 +5,8 @@ Once you have selected a color, click the "Draw Polygon" button which will add c
 
 Simply click in the positions you want your polygon to occupy and when you are happy with the polygon press the ESC key to stop drawing.
 
+![alt text](https://github.com/Will-J-Gale/Polygon-Anotator/blob/master/Wiki%20Images/Draw%20Polygon.png)
+
 ## Manipulating drawn polygons
 There are two way to manipulate polygons, either move it as a whole, or move individual points
 
@@ -15,11 +17,20 @@ To move an individual point, click on the point you wish to move and drag it aro
 ## Adding points to existing polygons
 When you have selected a polygon (by clicking on it) you can add points at any of the lines in the selected polygon. If you hover your mouse over one of the lines, a new circle will appear, when this happens simply click the line to add a point at that position.
 
+![alt text](https://github.com/Will-J-Gale/Polygon-Anotator/blob/master/Wiki%20Images/Add%20Control%20To%20Polygon.png)
+
 ## Deleting points from polygon
 To delete a point from a polygon, hover over the point you want to delete, right click and click "Delete Control"
+
+![alt text](https://github.com/Will-J-Gale/Polygon-Anotator/blob/master/Wiki%20Images/Delete%20Control.png)
 
 ## Deleting polygon
 To delete a polygon, when you have selected a polygon, either right click on it and click "Delete Polygon" or press the DEL key
 
+![alt text](https://github.com/Will-J-Gale/Polygon-Anotator/blob/master/Wiki%20Images/Delete%20Polygon.png)
+
 ## Changing Colors 
 To change the color of a polygon, first select it, then either press the "Change Color" button on the left menu or right click and click "Change Color"
+
+![alt text](https://github.com/Will-J-Gale/Polygon-Anotator/blob/master/Wiki%20Images/Change%20Color%20Before.png)
+![alt text](https://github.com/Will-J-Gale/Polygon-Anotator/blob/master/Wiki%20Images/Change%20Color%20After.png)
