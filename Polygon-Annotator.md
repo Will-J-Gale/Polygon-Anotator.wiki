@@ -1,4 +1,3 @@
-# Polygon Annotator
 Polygon Annotator is very simply to use, you simply load in your image(s) and draw different colored polygons around the items you want to classify
 
 ## Loading a single image
