@@ -1,4 +1,4 @@
-# Tool bar
+![alt text](https://github.com/Will-J-Gale/Polygon-Anotator/blob/master/Wiki%20Images/Toolbar.PNG)
 
 ## Polygon Color
 This allows you to choose the color of the polygon that will be drawn from a drop down menu, you can also use the number keys 0-9 to select the first 10 colors of this list
