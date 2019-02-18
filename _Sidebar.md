@@ -8,4 +8,5 @@
 
 [Saving Images](https://github.com/Will-J-Gale/Polygon-Anotator/wiki/Saving-Images)
 
+[Shortcuts](https://github.com/Will-J-Gale/Polygon-Anotator/wiki/Shortcuts)
 
