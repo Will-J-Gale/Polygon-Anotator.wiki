@@ -28,7 +28,7 @@ Loads the next image (only if a folder is loaded)
 Loads the previous image (only if a folder is loaded)
 
 ## Copy Polygons
-When enabled, all polygons drawn will be copied when the next image is loaded
+When enabled, all polygons drawn will be copied when the next image is loaded, great for when labeling video
 
 ## Hide Controls
 When enabled, all controls will be hidden, and only the controls of the selected polygon will be shown/movable 
